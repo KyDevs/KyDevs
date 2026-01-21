@@ -1,0 +1,214 @@
+/**
+ * Admin Styles for Classified Ads Export System
+ */
+
+/* Approval Queue Styles */
+.payment-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.payment-status.payment-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.payment-status.payment-paid {
+    background: #d4edda;
+    color: #155724;
+}
+
+.approve-ad {
+    margin-left: 5px;
+}
+
+/* Preview Modal Styles */
+#ad-preview-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100000;
+}
+
+.ad-preview-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.ad-preview-content {
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+    max-height: 90vh;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow-y: auto;
+}
+
+.ad-preview-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.ad-preview-close:hover {
+    color: #333;
+}
+
+/* Export Page Styles */
+.export-form-section,
+.export-history-section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.export-form-section h2,
+.export-history-section h2 {
+    margin-top: 0;
+}
+
+.export-form .form-table th {
+    width: 200px;
+}
+
+.export-form .button-large .dashicons {
+    margin-top: 4px;
+}
+
+/* Admin Meta Box Styles */
+.form-table th {
+    width: 150px;
+}
+
+.form-table input[type="date"],
+.form-table input[type="email"],
+.form-table input[type="url"],
+.form-table input[type="number"] {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Dashboard Styles */
+.classified-ads-dashboard-widget .inside {
+    margin: 0;
+    padding: 0;
+}
+
+.classified-ads-dashboard-widget .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.classified-ads-dashboard-widget .stat-box {
+    text-align: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+.classified-ads-dashboard-widget .stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0073aa;
+}
+
+.classified-ads-dashboard-widget .stat-label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    margin-top: 5px;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 782px) {
+    .ad-preview-content {
+        width: 95%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    .form-table th,
+    .form-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .form-table th {
+        padding-bottom: 5px;
+    }
+}
+
+/* Admin Bar Icon */
+#wp-admin-bar-cae-export .ab-icon:before {
+    content: "\f316";
+    top: 2px;
+}
+
+/* Notification Styles */
+.cae-notification {
+    position: fixed;
+    top: 32px;
+    right: 20px;
+    background: white;
+    padding: 15px 20px;
+    border-left: 4px solid #00a0d2;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    animation: slideIn 0.3s ease-out;
+}
+
+.cae-notification.success {
+    border-left-color: #46b450;
+}
+
+.cae-notification.error {
+    border-left-color: #dc3232;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Table Row Actions */
+.wp-list-table .row-actions {
+    color: #ddd;
+}
+
+.wp-list-table tr:hover .row-actions {
+    color: #000;
+}
+
+/* Button Spacing */
+.button-small {
+    margin-right: 5px;
+}
